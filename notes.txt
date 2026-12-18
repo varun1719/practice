@@ -62,6 +62,6 @@ there are 5 types
 4.outer join 
 5.cross join ( cartesian product)
  
-
+hlo this is important msg for the all developers
 
 
