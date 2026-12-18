@@ -62,5 +62,6 @@ there are 5 types
 4.outer join 
 5.cross join ( cartesian product)
 this is can be written by the reference of the vamsi bavani
+this is imp
 
 
