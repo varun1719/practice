@@ -1,0 +1,65 @@
+creating a table:
+create database college;
+use collge;
+create table Students(
+StudentId INT PRIMARY KEY,
+FirstName VARCHAR(50) NOT NULL,
+LastName VARCHAR(50) NOT NULL,
+Age INT CHECK (Age > 3),
+Gender CHAR(1) CHECK (Gender IN ('M', 'F'))
+);
+
+
+alter table Students
+add Email VARCHAR(100);
+
+fk:
+create table Classes (
+ClassId INT PRIMARY KEY,
+ClassName VARCHAR(50) NOT NULL,
+TeacherId INT,
+FOREIGN KEY (TeacherId) REFERENCES Teachers(TeacherId)
+);
+
+update Students set email='sai' where Studentid=1;
+
+
+select * from Students where Gender='M';
+
+delete from Students where StudentId = 2;
+
+select StudentId, Age from Students;
+
+select StudentId Age from Students where LastName = 'Panda' ;
+
+select Age StudentId, LastName from Students where LastName = 'Panda order by Age desc;
+
+select Age StudentId, LastName from Students where LastName = 'Panda order by Age asc;
+
+select distinct StudentId from Students;
+
+
+AGG FUNCTIONS:
+select count(*) from Students;
+
+select avg(Age) as AvgAge from Students;
+
+select min(Age) as MinAge from Students;
+
+select max(Age) as MaxAge from Students;
+
+select sum(Age) as SumAge from Students;
+
+
+Joins:
+it is way to combine two or more tables based on the some related column.
+based on one column we can add the tables together.
+there are 5 types 
+1.left join
+2.right join
+3.inner join
+4.outer join 
+5.cross join ( cartesian product)
+
+
+
