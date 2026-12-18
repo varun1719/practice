@@ -40,6 +40,7 @@ select distinct StudentId from Students;
 
 
 AGG FUNCTIONS:
+
 select count(*) from Students;
 
 select avg(Age) as AvgAge from Students;
@@ -60,6 +61,6 @@ there are 5 types
 3.inner join
 4.outer join 
 5.cross join ( cartesian product)
-
+this is can be written by the reference of the vamsi bavani
 
 
