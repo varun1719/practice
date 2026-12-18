@@ -63,6 +63,5 @@ there are 5 types
 5.cross join ( cartesian product)
  
 
-int sonu=10;
 
 
